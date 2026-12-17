@@ -12,6 +12,6 @@ class Settings(BaseSettings):
     vision_model: str = "gpt-4o"
     vision_api_key: str = ""
     max_screenshot_bytes: int = 5_000_000
-    model_config = SettingsConfigDict(env_file=".env", extra="ignore")
+    model_config = SettingsConfigDict(env_file=".env", env_prefix="SKYDIVE_", extra="ignore")
 
 settings = Settings()
