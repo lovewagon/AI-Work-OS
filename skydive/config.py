@@ -7,6 +7,11 @@ class Settings(BaseSettings):
     approval_required: bool = True
     screenshot_dir: str = "data/screenshots"
     audit_log: str = "data/audit.jsonl"
+    vision_enabled: bool = False
+    vision_base_url: str = "https://api.openai.com/v1"
+    vision_model: str = "gpt-4o"
+    vision_api_key: str = ""
+    max_screenshot_bytes: int = 5_000_000
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
 settings = Settings()
