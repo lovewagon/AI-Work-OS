@@ -1,7 +1,7 @@
 from __future__ import annotations
 from typing import Any
 
-ALLOWED_HOTKEYS = {"ctrl", "alt", "shift", "tab", "enter", "esc", "a", "c", "v", "x", "z", "s"}
+ALLOWED_HOTKEYS = {"ctrl", "alt", "shift", "tab", "enter", "esc", "a", "c", "v", "x", "z", "s", "l"}
 MAX_ACTIONS_PER_PLAN = 5
 MAX_TEXT_LENGTH = 1000
 

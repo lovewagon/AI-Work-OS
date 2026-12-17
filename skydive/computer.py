@@ -27,7 +27,7 @@ class Computer:
         pyautogui.write(text, interval=0.01)
 
     def hotkey(self, keys: list[str]) -> None:
-        allowed = {"ctrl", "alt", "shift", "tab", "enter", "esc", "a", "c", "v", "x", "z", "s"}
+        allowed = {"ctrl", "alt", "shift", "tab", "enter", "esc", "a", "c", "v", "x", "z", "s", "l"}
         if not keys or len(keys) > 4 or any(k.lower() not in allowed for k in keys):
             raise ValueError("Hotkey is not in the permitted set")
         pyautogui.hotkey(*keys)
